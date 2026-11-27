@@ -398,7 +398,7 @@ pl:
       evening_salutation: Dobry wieczór
     playlist_setup_progress:
       configure: Skonfiguruj
-      configured_count: "Skonfigurowano %{configured} z %{total}"
+      configured_count: Skonfigurowano %{configured} z %{total}
       eyebrow: Konfiguracja playlisty
       needs_configuration: Wymaga konfiguracji
       needs_values: 'Uzupełnij wartości pól: %{fields}'
@@ -648,7 +648,7 @@ pl:
       reveal_transition: Przejście
       reveal_transition_hint: Po wyświetleniu nowego ekranu jego wiersze, kafelki i wykresy pojawiają się po kolei. Działa z natywnymi pluginami.
       reveal_transitions:
-        'off': 'Wyłączone'
+        'off': Wyłączone
         gentle: Delikatne
         lively: Dynamiczne
       reveal_refresh: Odśwież
@@ -782,7 +782,7 @@ pl:
     badges:
       top_10: Top 10
       top_100: Top 100
-      top_in_category: "Nr 1 w kategorii %{category}"
+      top_in_category: Nr 1 w kategorii %{category}
       top_10_in_category: Top 10 w kategorii %{category}
       trending: Popularne teraz
       new: Nowe
@@ -963,8 +963,8 @@ pl:
       plugin: Plugin
       open: Otwórz
       open_in_new_tab: Otwórz %{name} w nowej karcie
-      installs_html: "Liczba instalacji: %{number}"
-      forks_html: "Liczba forków: %{number}"
+      installs_html: 'Liczba instalacji: %{number}'
+      forks_html: 'Liczba forków: %{number}'
       by_html: 'Autor: %{author}'
       save_error_title: Nie udało się zapisać Twoich wyborów
       save_error_message: Twoje wybory zostały zachowane w kolejce. Spróbuj ponownie, aby dokończyć konfigurację.
@@ -990,10 +990,10 @@ pl:
       replace_warning: Spowoduje to zastąpienie obecnych pozycji (%{playlist_items}) wybranymi pozycjami (%{accepted_picks}).
       playlist_items:
         one: "%{count} obecny element playlisty"
-        other: "Liczba obecnych elementów playlisty: %{count}"
+        other: 'Liczba obecnych elementów playlisty: %{count}'
       accepted_picks:
         one: "%{count} zaakceptowana pozycja"
-        other: "Liczba zaakceptowanych pozycji: %{count}"
+        other: 'Liczba zaakceptowanych pozycji: %{count}'
       replace_hint: Użyj tej opcji, jeśli ta persona ma utworzyć playlistę tego urządzenia TRMNL od nowa. Obecne elementy playlisty zostaną usunięte.
       replace_confirmation: Rozumiem, że ta operacja zastąpi moją obecną playlistę.
       replace_empty_hint: Tworzy nową playlistę dla tego urządzenia TRMNL i stosuje proponowane godziny uśpienia.
@@ -1013,7 +1013,7 @@ pl:
       sleep: Uśpienie
       refresh: Odśwież
       refresh_every: co %{minutes} min
-      sleep_off: 'Wyłączone'
+      sleep_off: Wyłączone
       pick_status: Status wybranych pozycji
       checkmark_configured: Znacznik wyboru = skonfigurowano
       dot_needs_configuration: żółta kropka = wymaga konfiguracji
@@ -1226,13 +1226,13 @@ pl:
         column: Kolumna
         column_count:
           one: "%{count} kolumna"
-          other: "Liczba kolumn: %{count}"
+          other: 'Liczba kolumn: %{count}'
         column_reverse: Kolumna odwrócona
         column_reverse_short: C↕
         columns: Kolumny
         comment: Komentarz
         component: Komponent
-        component_docs: "Dokumentacja %{title}"
+        component_docs: Dokumentacja %{title}
         component_preview: Podgląd komponentu
         condensed: Skondensowany
         conditional: Warunkowy
@@ -1284,7 +1284,7 @@ pl:
         error: Błąd
         error_count:
           one: "%{count} błąd"
-          other: "Liczba błędów: %{count}"
+          other: 'Liczba błędów: %{count}'
         failed_to_load_templates: Nie udało się wczytać szablonów.
         fill: Wypełnienie
         filled: Wypełniony
@@ -1345,7 +1345,7 @@ pl:
         line_chartkick: Liniowy (Chartkick)
         line_count:
           one: "%{count} wiersz"
-          other: "Liczba wierszy: %{count}"
+          other: 'Liczba wierszy: %{count}'
         lines: Wiersze
         link: Link
         liquid_block: Blok Liquid
@@ -1360,7 +1360,7 @@ pl:
         loading_templates: Wczytywanie szablonów...
         log_count:
           one: "%{count} wpis logu"
-          other: "Liczba wpisów logu: %{count}"
+          other: 'Liczba wpisów logu: %{count}'
         loop: Pętla
         margin: Margines
         marquee_select: Zaznaczanie obszaru
@@ -1375,7 +1375,7 @@ pl:
         minutes_ago: "%{count} min temu"
         mixed: Mieszane
         modulation: Modulacja
-        modulation_lines: "Wiersze: %{name}"
+        modulation_lines: 'Wiersze: %{name}'
         mouse_click: Kliknij
         mouse_click_lowercase: kliknij
         mouse_drag: Przeciągnij
@@ -1385,7 +1385,7 @@ pl:
         move_or_reorder: Przenieś lub zmień kolejność
         multi_series_line: Wykres liniowy z wieloma seriami
         network_error: Błąd sieci
-        'no': 'Nie'
+        'no': Nie
         no_editable_settings: Brak edytowalnych ustawień
         no_elements_yet: Nie ma jeszcze elementów
         no_gap: Bez odstępu
@@ -1399,8 +1399,8 @@ pl:
         not_yet_saved: Jeszcze nie zapisano
         numeric_style: Styl liczb
         object_fit: Dopasowanie obiektu
-        'off': 'Wyłączone'
-        'on': 'Włączone'
+        'off': Wyłączone
+        'on': Włączone
         on_background: Na tle
         on_black: Na czarnym tle
         on_dark: Na ciemnym tle
@@ -1451,11 +1451,11 @@ pl:
         small: Mały
         snapshot_count:
           one: "%{count} migawka"
-          other: "Liczba migawek: %{count}"
+          other: 'Liczba migawek: %{count}'
         snapshot_edited: edytowano
         snapshot_initial: początkowa
         snapshot_latest_suffix: " · najnowsza"
-        snapshot_line_delta: "Liczba wierszy: %{delta}"
+        snapshot_line_delta: 'Liczba wierszy: %{delta}'
         snapshots_scope: dla %{tab}
         some_template_layouts_unavailable: Niektóre układy szablonów są niedostępne.
         source_src: Źródło (src)
@@ -1480,7 +1480,7 @@ pl:
         table_row: Wiersz tabeli
         tabular_nums: Cyfry tabelaryczne
         template_missing_layouts: W tym szablonie brakuje co najmniej jednego układu.
-        template_preview_title: "Podgląd szablonu %{view}"
+        template_preview_title: Podgląd szablonu %{view}
         text: Tekst
         text_align: Wyrównanie tekstu
         text_color: Kolor tekstu
@@ -1491,7 +1491,7 @@ pl:
         top: Góra
         typography: Typografia
         underline: Podkreślenie
-        unit_for: "Jednostka: %{label}"
+        unit_for: 'Jednostka: %{label}'
         unknown: Nieznane
         unless: Chyba że
         unsaved_changes: Niezapisane zmiany
@@ -1506,7 +1506,7 @@ pl:
         warning: Ostrzeżenie
         warning_count:
           one: "%{count} ostrzeżenie"
-          other: "Liczba ostrzeżeń: %{count}"
+          other: 'Liczba ostrzeżeń: %{count}'
         weight: Grubość
         white: Biały
         white_default: Biały (domyślny)
@@ -1613,7 +1613,7 @@ pl:
       no_plugins_match: Brak pasujących pluginów
       plugin_docs: Dokumentacja pluginu
       premade_templates_hint: Zacznij od gotowych szablonów
-      preview_title: "Podgląd edytora kodu szablonu: %{layout}"
+      preview_title: 'Podgląd edytora kodu szablonu: %{layout}'
       quadrant: Ćwiartka
       remove_transform: Usuń skrypt transformacji
       remove_transform_confirm: Trwale usunąć skrypt transformacji z serwera? Tej operacji nie można cofnąć.
@@ -1628,7 +1628,7 @@ pl:
       starter_template_hint: Użyj szablonu początkowego dla tego układu
       view_size: Rozmiar widoku
       view_tabs: Karty widoków
-      visual_preview_title: "Podgląd edytora wizualnego: %{layout}"
+      visual_preview_title: 'Podgląd edytora wizualnego: %{layout}'
       write_markup_hint: Wpisz kod szablonu w panelu Kod
       zoom_in_hint: Powiększ widok, aby rozpocząć
   mfa:
@@ -1914,7 +1914,7 @@ pl:
         title: Uwaga — sprawdź przed publikacją
       recipe_lander:
         available_settings: Dostępne ustawienia
-        fork_warning: 'Fork tworzy kopię tej receptury, którą możesz edytować. Aktualizacje autora nie trafiają już automatycznie do Twojej kopii. W ustawieniach pluginu zobaczysz, kiedy receptura się zmieniła, i stamtąd możesz przejąć zmiany.'
+        fork_warning: Fork tworzy kopię tej receptury, którą możesz edytować. Aktualizacje autora nie trafiają już automatycznie do Twojej kopii. W ustawieniach pluginu zobaczysz, kiedy receptura się zmieniła, i stamtąd możesz przejąć zmiany.
     show:
       full_view_not_available: Widok pełnoekranowy niedostępny
       half_horizontal_view_not_available: Widok połowy poziomej niedostępny
@@ -2109,7 +2109,7 @@ pl:
     index:
       no_plugin_settings_found: Ten plugin nie został jeszcze skonfigurowany.
       analytics: Analityka
-      meta_title: "Ustawienia pluginu %{plugin}"
+      meta_title: Ustawienia pluginu %{plugin}
       page_title: Pluginy | %{company}
     health_status_banner:
       short_heading: Analityka pluginu
@@ -2227,6 +2227,7 @@ pl:
       justification_placeholder: Tekst na TRMNL X jest celowo mniejszy, aby cały tydzień zmieścił się na jednym ekranie.
       justification_submit: Zapisz moje uzasadnienie
       your_reason: Twoje uzasadnienie. Możesz teraz przesłać recepturę, a nasz zespół zapozna się z nim podczas weryfikacji.
+      failed_too_large: trmy couldn't review this one because the recipe holds more than %{size} kB of text, which is more than trmy can check. Make it smaller and ask again, or submit when you're ready and a person on our team will look at it.
     data_flow:
       title: Przepływ danych
       markup: Kod szablonu
@@ -2311,7 +2312,7 @@ pl:
       add_another: Dodaj kolejne
       add_another_label: Dodaj kolejne pole %{field}
       help: Wprowadź po jednej wartości w każdym wierszu. Przecinki w poszczególnych wartościach są niedozwolone.
-      inputs_label: "Pola %{field}"
+      inputs_label: Pola %{field}
       remove_input: Usuń to pole
     oauth_cards:
       authorize_with_account: Kliknij poniżej, aby autoryzować dostęp za pomocą swojego konta.
@@ -2380,7 +2381,7 @@ pl:
         merged: Przejęto zmiany z receptury do %{file}.
         replaced: "%{file} korzysta teraz z wersji z receptury."
         conflict: "%{file} zawiera zmiany, które kolidują z Twoimi. Nic nie zapisano."
-        not_mergeable: "W przypadku %{file} można użyć tylko wersji z receptury."
+        not_mergeable: W przypadku %{file} można użyć tylko wersji z receptury.
         unchanged: "%{file} nie zawiera zmian do przejęcia."
         taken_all:
           one: Przejęto zmiany z receptury do 1 pliku.
@@ -2394,6 +2395,15 @@ pl:
         transform_js: Skrypt transformacji
         tidbyt_canvas: Obszar roboczy Tidbyt
         vestaboard_canvas: Obszar roboczy Vestaboard
+    wall_picture:
+      share: Share on a wall
+      hint: Make a public page with this screen on a TRMNL on a wall, to post where you like.
+      confirm_button: Make public page
+      confirm: This makes a public page with this screen on it. Anyone with the link can see it, and search engines may index it.
+      making: Making picture…
+    wall_shares:
+      create:
+        not_landscape: This screen is portrait or turned on its side, so it does not fit the wall photo yet.
   recipes:
     index:
       newest_to_oldest: Od najnowszych do najstarszych
@@ -3324,7 +3334,7 @@ pl:
           wifi: Connects straight to the customer's Wi-Fi
           mounting: Hangs from its hook recess, with no cable to the door
         capabilities:
-          battery: 'Battery-powered ePaper: 3 to 6 months per charge at typical refresh rates, recharged over USB-C'
+          battery: 'Battery-powered ePaper: 4 to 8 months per charge at the default 15-minute refresh, recharged over USB-C'
           wifi: Connects straight to Wi-Fi, with no local gateway
           enterprise_wifi: 'Joins WPA2-Enterprise (802.1X) networks: TRMNL OG, and TRMNL X on 2.4 GHz'
           calendars: Google (personal accounts and Workspace), Microsoft (Outlook, Exchange Online rooms and Microsoft Places workspaces) and any iCal feed
@@ -3412,7 +3422,7 @@ pl:
             answer: The customer's IT administrator approves the calendar connection and the Wi-Fi access. The partner and the customer agree on who does each step for each project.
           battery:
             question: How long does the battery last?
-            answer: 3 to 6 months per charge at typical refresh rates. Faster refresh uses more battery, so a display next to a busy room can stay plugged in over USB-C.
+            answer: 4 to 8 months per charge at the default 15-minute refresh. Faster refresh uses more battery, so a display next to a busy room can stay plugged in over USB-C.
           dealer:
             question: Can an office furniture dealer sell it?
             answer: Yes, as a referral or with assisted resale, where a qualified technician does the IT setup. We agree on terms and onboarding with each partner.
@@ -3743,7 +3753,7 @@ pl:
             answer: Yes. Open any room or collection at its own private URL in a browser, on a tablet, TV or LCD screen. It needs no login or app, and refreshes itself. TRMNL ePaper is optional, and a one-time purchase if you want it.
           power_at_door:
             question: Do TRMNL displays need power at the door?
-            answer: No. A TRMNL runs 3 to 6 months per charge at typical refresh rates, and hangs from its hook recess. Recharge it over USB-C a few times a year.
+            answer: No. A TRMNL runs 4 to 8 months per charge at the default 15-minute refresh, and hangs from its hook recess. Recharge it over USB-C a few times a year.
           switch:
             question: Can I switch from Envoy without moving data?
             answer: Yes. Booking reads the same Google or Microsoft room calendars, so your bookings stay where they are. You can run both until your Envoy contract ends.
@@ -3928,7 +3938,7 @@ pl:
           android_battery: No months-long battery life, and not as simple to install as ePaper
           android_best_for: Deployments that need a color tablet and can meet its installation needs.
           epaper_title: 'ePaper: built for room availability'
-          epaper_power: 'Very low power use: 3–6 months between charges at typical refresh rates'
+          epaper_power: 'Very low power use: 4–8 months between charges at the default 15-minute refresh'
           epaper_mounting: Mounts where there is no outlet or cable
           epaper_no_mdm: No kiosk lockdown or mobile device management (MDM) enrollment
           epaper_reading: Reads like paper from any angle, and does not glow
@@ -3946,7 +3956,7 @@ pl:
           trmnl_refresh: About 2 seconds per redraw
           power: Power
           tablet_power: Mains power, always on
-          trmnl_power: Battery, 3–6 months a charge, USB-C
+          trmnl_power: Battery, 4–8 months a charge, USB-C
           wall_mounting: Wall mounting
           tablet_wall_mounting: Locking enclosure, plus a power cable or PoE
           trmnl_wall_mounting: Hook recess, no cable to the door
@@ -4008,7 +4018,7 @@ pl:
             answer: Yes. Open any room or collection at its own private URL in the tablet's browser. It needs no login or app, and refreshes itself. To keep the page on screen, use Guided Access on an iPad or app pinning on Android.
           battery:
             question: How long does the battery last on a TRMNL display?
-            answer: 3 to 6 months per charge at typical refresh rates. Faster refresh uses more battery, so a display next to a busy room can stay plugged in over USB-C.
+            answer: 4 to 8 months per charge at the default 15-minute refresh. Faster refresh uses more battery, so a display next to a busy room can stay plugged in over USB-C.
           screen_updates:
             question: How quickly does a new booking show on the screen?
             answer: In a browser, within a minute. On ePaper, we redraw each room every five minutes, and the device shows it at its own refresh rate.
@@ -4481,6 +4491,7 @@ pl:
       x_position: Pozycja X
       y_position: Pozycja Y
       too_large_to_preview: Too large to show here. You can still insert it into your markup.
+      too_large_for_tree: Too large to show as a tree. The start of its JSON is below, and you can still insert it into your markup.
     editor_labels:
       composition_not_ready: Kompozycja nie jest jeszcze gotowa.
       could_not_load_selected_image: Nie udało się wczytać wybranego obrazu.
@@ -4756,6 +4767,12 @@ pl:
       subject: your TRMNL %{noun} "%{name}" is %{state}
       subject_google_photos: 'action needed: reselect your TRMNL photos'
       transitioned_html: your %{noun} "<strong>%{name}</strong>" just transitioned to <strong>%{state}</strong>.
+    recipe_review_failed:
+      subject: trmy couldn't review %{name}
+      greeting: Hi,
+      failed: trmy, our internal review agent, couldn't review %{name}.
+      read: Open your review
+      next: You can still submit it when you're ready, and a person on our team will look at it.
   pages:
     flash_firmware:
       linux_warning: Flashowanie z Linuksa często kończy się niepowodzeniem, ponieważ Chrome nie może otworzyć portu szeregowego. Dodaj użytkownika do grupy dialout (sudo usermod -aG dialout $USER), wyloguj się i zaloguj ponownie, a następnie spróbuj jeszcze raz. Jeśli to nie pomoże, użyj Chrome lub Edge na komputerze Mac albo z Windows.
@@ -4992,8 +5009,8 @@ pl:
       build_playlist: Build a playlist
       layouts_alt: Example TRMNL dashboard layouts
       layouts: Choose from 8 layouts to build the perfect dashboard. Create groups for different periods of the day. Just point and click.
-      charge: Charge every 3 months
-      charge_alt: TRMNL battery lasts 3-6 months per charge
+      charge: Charge every 4-8 months
+      charge_alt: TRMNL battery lasts 4-8 months per charge
       no_fuss: You don't want to maintain another device. TRMNL adds value without any fuss. It even puts itself to sleep.
     about:
       meta_title: About Us
@@ -5326,7 +5343,7 @@ pl:
         browse_integrations: Browse integrations
         custom_description: Use our hosted platform and we handle everything. Want more control? Self-host the whole stack, or preload your own plugins on every device you buy.
         custom_title: Turnkey or fully custom
-        deploy_description: 3–6 months per charge — and information that stays current. No cables. No outlets. Our hardware only draws power when the screen refreshes.
+        deploy_description: 4–8 months per charge — and information that stays current. No cables. No outlets. Our hardware only draws power when the screen refreshes.
         deploy_title: Deploy and forget
         description: TRMNL adapts to how your organization operates. Put your brand on the device, connect your tools, display your data. Whether you need a turnkey deployment or a fully custom ecosystem, the platform flexes to fit.
         eyebrow: Fits your organization
@@ -5364,7 +5381,7 @@ pl:
         required_fees: Required fees/month
         title: Your data already exists.
       operations:
-        battery: 3-6 month battery
+        battery: 4-8 month battery
         battery_description: No cables, no outlets, no electricians. Truly wireless deployment.
         body: Room availability, team announcements, lunch menus, event calendars. Battery-powered, no wiring required, mounts anywhere. Replace static signage with calm, digital menus. TRMNL lets you effortlessly highlight new menu items, promote seasonal specials, and advertise special events without distraction.
         eyebrow: Digital Signage
@@ -5573,7 +5590,7 @@ pl:
         title: Frequently Asked Questions
         wifi_answer: No, OG connects via 2.4GHz Wi-Fi only. If you need 5GHz, consider TRMNL X.
         wifi_question: Does OG work with 5GHz Wi-Fi?
-      hero_description: TRMNL OG is a 7.5" ambient display that keeps you informed without taking over your workspace. Charge it every 3-6 months. Set it and forget it.
+      hero_description: TRMNL OG is a 7.5" ambient display that keeps you informed without taking over your workspace. Charge it every 4-5 months. Set it and forget it.
       hero_title: The compact ePaper display for your desk.
       meta_title: TRMNL OG | The Compact ePaper Display for Your Desk
       pricing:
@@ -5586,7 +5603,7 @@ pl:
         title: Pricing
       specs:
         battery: Battery
-        battery_value: 1,800 mAh (3-6 months) / 2,500 mAh upgrade available (6+ months)
+        battery_value: 1,800 mAh (about 4 months) / 2,500 mAh upgrade (about 5 months), at a 15-minute refresh
         build: Build
         build_value: Premium soft-touch ABS plastic, chrome-plated steel kickstand
         charging: Ładowanie
@@ -5621,7 +5638,7 @@ pl:
         title: In the box
         usb_cable: USB-C cable
       why_og:
-        battery: 3-6 month battery life
+        battery: 4-5 month battery life
         battery_body: Charge it twice a year
         body: TRMNL OG was designed to sit on your desk without demanding attention or space. At 6.7" × 4.5", it's smaller than a paperback. The built-in metal kickstand props it up at the perfect angle. The wall-mount hole lets you hang it if desk space is tight.
         compact: Compact and unobtrusive
@@ -5647,7 +5664,7 @@ pl:
         gesture_controls: Gesture controls
         grayscale: Skala szarości
         learn_about_og: Learn about TRMNL OG
-        'no': 'Nie'
+        'no': Nie
         og_best_for: Desks, compact spaces
         price: Price
         shades: "%{shade_count} shades"
@@ -5656,7 +5673,7 @@ pl:
         title: How X compares to OG
         waterproof: Waterproof
         x_best_for: Kitchens, walls, shared areas
-        'yes': 'Tak'
+        'yes': Tak
       cover_alt: TRMNL for Business
       faq:
         plugins_answer: Yes. OG and X share the same plugin ecosystem — %{plugin_count}+ plugins and growing.
@@ -5677,7 +5694,7 @@ pl:
         title: Pricing
       specs:
         battery: Battery
-        battery_value: 3-6 months between charges
+        battery_value: 4-8 months between charges (6,000 or 12,000 mAh)
         compatibility: Compatibility
         compatibility_value: Same %{plugin_count}+ plugin ecosystem as OG
         connectivity: Connectivity
@@ -5702,7 +5719,7 @@ pl:
         wall_display: Wall-mounted display
         wall_display_body: Hallway info center, living room art, or meeting room schedule.
       why_x:
-        battery: 3-6 month battery
+        battery: 4-8 month battery
         battery_body: Same insane battery life as OG
         body: TRMNL X takes everything great about OG and scales it up. The 10.3" display gives you more room for information. 16 grayscale shades (vs. 4 on OG) make photos and charts look dramatically better. Waterproof construction means it can live in your kitchen or bathroom. And gesture controls let you interact without touching the screen.
         display: 10.3" high-density display
@@ -6141,7 +6158,7 @@ pl:
       font_features:
         description: Fractions, numerators, denominators
         footer_left: OpenType fraction features are available for compact numeric strings
-        'off': 'Wyłączone'
+        'off': Wyłączone
         on_frac: On / frac
       glyph_tables:
         bold: Pogrubienie
@@ -8191,7 +8208,7 @@ pl:
       label: Czaty
       archived:
         one: 1 zarchiwizowany czat
-        other: "Liczba zarchiwizowanych czatów: %{count}"
+        other: 'Liczba zarchiwizowanych czatów: %{count}'
       today: Dzisiaj
       earlier: Wcześniej
     composer:
@@ -8235,9 +8252,10 @@ pl:
       send_privately: Wyślij prywatnie
       private_target_html: Serwer wykonuje <strong>%{action}</strong> z tymi wartościami i Twoim sekretem.
       playlist_item_on_device: "%{item} na %{device}"
+      confirm_all: Confirm all %{count}
     field_list:
-      'yes': 'Tak'
-      'no': 'Nie'
+      'yes': Tak
+      'no': Nie
     secret_kinds:
       private_key: klucz prywatny
       api_key: klucz API
@@ -8263,21 +8281,21 @@ pl:
     device_list:
       title:
         one: 1 urządzenie
-        other: "Liczba urządzeń: %{count}"
+        other: 'Liczba urządzeń: %{count}'
       more:
         one: Jeszcze 1 urządzenie
-        other: "Pozostałe urządzenia: %{count}"
+        other: 'Pozostałe urządzenia: %{count}'
     playlist_card:
       items:
         one: 1 element
-        other: "Liczba elementów: %{count}"
+        other: 'Liczba elementów: %{count}'
       now: Teraz wyświetlane
       hidden: Ukryte
       open: Otwórz playlistę
       empty: Ta playlista jest pusta.
       more:
         one: Jeszcze 1 element
-        other: "Pozostałe elementy: %{count}"
+        other: 'Pozostałe elementy: %{count}'
     plugin_analytics_card:
       title: Twoje opublikowane pluginy
       installs: instalacje
@@ -8304,10 +8322,10 @@ pl:
       remove: Usuń ze strony głównej
       dismiss: Zamknij
       starter_hint: Przypnij kartę z dowolnego czatu, aby utworzyć własną stronę główną.
-      low_battery: "Poziom baterii %{device} wynosi %{percent}%"
-      plugin_error: "Plugin %{plugin} został zatrzymany z powodu błędu"
-      device_offline: "Urządzenie %{device} ostatnio zgłosiło się %{time} temu"
-      empty_playlist: "Urządzenie %{device} ma pustą playlistę"
+      low_battery: Poziom baterii %{device} wynosi %{percent}%
+      plugin_error: Plugin %{plugin} został zatrzymany z powodu błędu
+      device_offline: Urządzenie %{device} ostatnio zgłosiło się %{time} temu
+      empty_playlist: Urządzenie %{device} ma pustą playlistę
       edit: Edytuj
       done: Gotowe
       move: Przenieś tę kartę. Przeciągnij ją lub użyj klawiszy strzałek.
@@ -8392,3 +8410,17 @@ pl:
     friendly_id_example: "%{friendly_id}, np. 2D319E"
     go_here: Przejdź tutaj
     select_time_zone: Wybierz strefę czasową
+  wall_shares:
+    show:
+      title: "%{name} on a TRMNL"
+      title_without_name: A screen on a TRMNL
+      description: A TRMNL owner's screen, shown on a TRMNL ePaper display. See how it is made and get your own.
+      how_it_is_made: See how it is made
+      get_a_trmnl: Get a TRMNL
+      owner_hint: Only you see this row. This page is public, and search engines may index it.
+      copy_link: Copy link
+      download: Download picture
+      delete: Delete link
+      delete_confirm: Delete this link? Anyone who has it will see a missing page.
+      made_by: Made by %{name}
+      open_picture: Open the full-size picture
