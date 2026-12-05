@@ -1992,7 +1992,7 @@ zh-CN:
     delete: 删除。这将完全删除插件的设置。要仅隐藏此插件，请从播放列表中删除。
     no_matches_found: 未找到匹配的插件。
     not_supported: 不支持当前设备
-    refreshing_now_please_wait: Refreshing now.
+    refreshing_now_please_wait: 正在刷新。
     reset_credentials: "%{plugin_name} 账户重置成功"
     form:
       advanced_settings: 高级设置
@@ -2007,14 +2007,14 @@ zh-CN:
       debug_logs_enabled_link: 查看日志
       disconnect_account: 断开账户连接
       manage_plugin: 设置 %{plugin}
-      force_refresh: Refresh now
-      force_refresh_hint: Your TRMNL shows this at its next check-in.
+      force_refresh: 立即刷新
+      force_refresh_hint: 您的 TRMNL 会在下次联网时显示它。
       force_refresh_click_here: 点击此处
-      force_refresh_click_here_hint: to make a new screen now
+      force_refresh_click_here_hint: 立即生成新画面
       force_refresh_not_possible: 此插件无法强制刷新，因为 TRMNL 服务器不执行图像处理。__点击此处__了解如何测试您的实例。
-      health_notifications: Health notifications
-      health_notifications_hint: Get an email when this plugin stops refreshing after repeated failures, or as soon as it starts failing. At most one email per state per incident.
-      health_notifications_checkbox: Email me when this plugin starts failing
+      health_notifications: 健康提醒
+      health_notifications_hint: 此插件多次失败后停止刷新时，或刚开始失败时，给您发邮件。同一次故障的同一状态最多发一封。
+      health_notifications_checkbox: 此插件开始失败时给我发邮件
       learn_more: 了解更多
       learn_more_recipe_author: 需要帮助？请在 Discord 上联系 %{recipe_author}。
       linked_account: 关联账户
@@ -2054,65 +2054,65 @@ zh-CN:
       synced: 已同步
       refresh_paused: 刷新已暂停
       refresh_paused_hint: 自动刷新已暂停。添加到播放列表以重新开始。
-      refresh_paused_hidden_hint: Auto-refresh is paused because this plugin is hidden. To keep its data fresh for other plugins, use the Plugin Merge strategy.
+      refresh_paused_hidden_hint: 此插件已隐藏，自动刷新已暂停。如需让其他插件用到的数据保持最新，请使用 Plugin Merge 策略。
       refresh_paused_mashup: 正在刷新混搭
       refresh_paused_mashup_hint: 全屏模式的自动刷新已暂停。混搭仍在更新。
       refresh_stopped: 自动刷新已停止。请修复插件错误以继续。
       view_recipe: 查看配方
       visit_docs: 查看文档
-      preview_from_device: Preview from %{device}
-      refresh_paused_merge: Refreshing via Plugin Merge
-      refresh_paused_merge_hint: Auto-refresh is paused because this plugin is hidden. Its data is kept fresh by %{names} via Plugin Merge.
-      clear_state: Clear Saved State
-      virtual_device_short_heading: Virtual device? Click below to generate screens.
-      virtual_device_long_heading: Virtual device? Use this to generate screens on demand.
-      description_hint: A short tagline for this plugin. Shown in search results if published as a recipe.
-      description_placeholder: Upcoming train departures
-      max_refresh_rate: Max refresh rate
-      max_refresh_rate_hint: Refreshes on-demand when your device checks in — no more often than the rate below. __Learn more__.
-      recipe_step_acknowledge: Acknowledge best practices
-      recipe_step_choose_visibility: Choose visibility
-      recipe_best_practices_acknowledgement: I've read and applied the plugin publishing __best practices__. A real human on the TRMNL team will thoughtfully review my submission and share detailed feedback.
-      recipe_licensing_note_label: Note
-      recipe_licensing_notice: Public plugins are subject to __Plugin Licensing__.
-      upload_image: Upload Image
-      upload_image_hint: Or upload directly from your browser.
-      upload_image_dropzone: Drag & drop, paste, or click to upload
-      upload_image_caption: PNG, JPEG, or WebP · max %{max_size}
-      upload_image_caption_for_device: PNG, JPEG, or WebP · max %{max_size} for device "%{device}"
+      preview_from_device: 以 %{device} 预览
+      refresh_paused_merge: 通过 Plugin Merge 刷新
+      refresh_paused_merge_hint: 此插件已隐藏，自动刷新已暂停。%{names} 通过 Plugin Merge 让它的数据保持最新。
+      clear_state: 清除已保存的状态
+      virtual_device_short_heading: 虚拟设备？点击下方生成画面。
+      virtual_device_long_heading: 虚拟设备？用这里按需生成画面。
+      description_hint: 此插件的一句话简介。发布为配方后会显示在搜索结果里。
+      description_placeholder: 即将发车的列车
+      max_refresh_rate: 最高刷新率
+      max_refresh_rate_hint: 设备联网时按需刷新，但不会比下面的频率更频繁。__了解更多__。
+      recipe_step_acknowledge: 确认最佳实践
+      recipe_step_choose_visibility: 选择可见范围
+      recipe_best_practices_acknowledgement: 我已阅读并遵循插件发布的__最佳实践__。TRMNL 团队会有真人认真审核我的提交，并给出详细反馈。
+      recipe_licensing_note_label: 注意
+      recipe_licensing_notice: 公开插件须遵守__插件许可__。
+      upload_image: 上传图片
+      upload_image_hint: 也可以直接从浏览器上传。
+      upload_image_dropzone: 拖放、粘贴或点击上传
+      upload_image_caption: PNG、JPEG 或 WebP · 最大 %{max_size}
+      upload_image_caption_for_device: PNG、JPEG 或 WebP · 设备“%{device}”最大 %{max_size}
       webhook_url: Webhook URL
-      webhook_url_hint: POST raw image data (PNG, JPEG, or WebP) to this URL to update the display.
-      plus_refresh_upsell: Rates shown in gray need TRMNL+. __Earn it free__.
+      webhook_url_hint: 向此 URL POST 原始图片数据（PNG、JPEG 或 WebP）即可更新显示。
+      plus_refresh_upsell: 灰色的频率需要 TRMNL+。__免费获取__。
       learn_more_native_short: 此插件由 TRMNL 维护。
       learn_more_native_long: 此插件为原生插件，由 TRMNL 维护。
       learn_more_recipe_short: 注意：此插件为配方。
       learn_more_recipe_long: 此插件为社区配方，不由 TRMNL 维护。
       learn_more_third_party_short: 注意：此插件由第三方提供。
       learn_more_third_party_long: 此插件由第三方提供，不由 TRMNL 维护。
-      polling_inherited_hint: Blank, so the recipe author's value is used. Fill it in to use your own; set your own URL and the author's headers and body no longer apply.
-      refresh_rate_floor_by_author: The recipe author limits installs to %{refresh_rate}.
-      refresh_rate_floor_by_owner: Limited to %{refresh_rate} by the "Fastest refresh rate" setting below.
-      parse_empty: Nothing rendered. Check that your Liquid conditions match the saved values. A select saves its option in lowercase.
-      use_existing_connection: Or use an account you already connected
-      use_connection_from: Use the connection from %{name}
-      uses_connection_from: Uses the connection from %{name}.
-      connect_another_google_account: Connect another Google account
-      save_to_use_connection: Click Save to finish linking this account.
-      connection_names_and_more: "%{names} and %{count} more"
-      use_different_account: Use a different account
-      error_summary_title: 'Fix these fields to save:'
-      lat_lon_pick_place: Pick a place from the list
-      lat_lon_no_matches: No matches — try a city or postal code, or paste coordinates like 33.74,-84.38
-      lat_lon_placeholder: Search a city or postal code, or enter lat,long
-      new_title: Add %{plugin}
+      polling_inherited_hint: 留空则使用配方作者的值。填写后使用您自己的值；设置了自己的 URL 后，作者的请求头和请求体不再生效。
+      refresh_rate_floor_by_author: 配方作者把安装的刷新率限制为 %{refresh_rate}。
+      refresh_rate_floor_by_owner: 受下方“最快刷新率”设置限制，为 %{refresh_rate}。
+      parse_empty: 没有渲染出内容。请检查 Liquid 条件是否和保存的值一致。下拉选择保存的选项是小写的。
+      use_existing_connection: 或使用您已连接的账户
+      use_connection_from: 使用 %{name} 的连接
+      uses_connection_from: 使用 %{name} 的连接。
+      connect_another_google_account: 连接另一个 Google 账户
+      save_to_use_connection: 点击保存，完成关联此账户。
+      connection_names_and_more: "%{names} 等 %{count} 个"
+      use_different_account: 使用其他账户
+      error_summary_title: 请修正以下字段后再保存：
+      lat_lon_pick_place: 从列表中选择一个地点
+      lat_lon_no_matches: 没有匹配结果。试试城市名或邮编，或直接粘贴坐标，例如 33.74,-84.38
+      lat_lon_placeholder: 搜索城市或邮编，或输入 纬度,经度
+      new_title: 添加 %{plugin}
       edit_title: "%{plugin} · %{name}"
-      linked_accounts_hint: This plugin reads from these accounts.
-      remove_account: Remove
-      remove_account_confirm: Remove %{account} from this plugin?
-      account_removed: Account removed.
-      stopped_notifications_checkbox: Email me when this plugin stops refreshing
-      reconnect_account: Reconnect
-      account_disconnected: No longer connected
+      linked_accounts_hint: 此插件从这些账户读取数据。
+      remove_account: 移除
+      remove_account_confirm: 要从此插件移除 %{account} 吗？
+      account_removed: 账户已移除。
+      stopped_notifications_checkbox: 此插件停止刷新时给我发邮件
+      reconnect_account: 重新连接
+      account_disconnected: 已断开连接
     import:
       archive_too_large: ZIP 文件过大（最大 %{max_mb} MB）
       missing_entry: ZIP 文件不包含 %{filename}
@@ -2121,330 +2121,330 @@ zh-CN:
     create:
       success: 插件设置创建并添加成功
       playlist: 播放列表
-      plugin_not_found: Plugin not found.
+      plugin_not_found: 未找到插件。
     destroy:
       success: 插件设置删除成功
     handle_canceled_consent: 用户取消授权
     update:
       success: 插件成功更新设置
-      required_fields_missing: Fill in %{fields} to finish setting up this plugin.
-      oauth_disconnected: Settings saved. OAuth was disconnected because scopes changed. Please reconnect.
+      required_fields_missing: 请填写 %{fields}，完成此插件的设置。
+      oauth_disconnected: 设置已保存。授权范围有变，OAuth 已断开，请重新连接。
       removed_options_in_use:
-        one: Saved. 1 install still uses %{values}, which you removed. Its screen may break unless your template still handles it.
-        other: Saved. %{count} installs still use %{values}, which you removed. Their screens may break unless your template still handles it.
+        one: 已保存。有 1 个安装仍在使用您删除的 %{values}。除非模板仍能处理它，否则其画面可能出错。
+        other: 已保存。有 %{count} 个安装仍在使用您删除的 %{values}。除非模板仍能处理它，否则这些画面可能出错。
     add_to_playlist:
-      added_to_device: Added to %{device}'s playlist
-    refresh_already_in_progress: A refresh is already in progress — your screen will update shortly.
+      added_to_device: 已添加到 %{device} 的播放列表
+    refresh_already_in_progress: 已有一次刷新正在进行，画面很快就会更新。
     remote_select:
-      awaiting_connection: Connect your account in the OAuth section above, then reload this page.
-      connection_broken: OAuth connection is broken — reconnect it in the OAuth section, then reload this page.
-      unavailable: Options failed to load — check the plugin's logs for details.
-      credentials_rejected: Those credentials were rejected — check them and reload this page.
-      no_homey: No Homey was found on this Athom account — add one in the Homey app, then reload this page.
-      mazevo_rooms_forbidden: This API key cannot list rooms. Allow the Building and Rooms Calls group on it in Mazévo, or enter the Room ID below.
-      outlook_mailbox_unavailable: Microsoft cannot open the mailbox of this account. It can be inactive, deleted, or on your organization's own Exchange server. Ask your IT team, or connect a different Microsoft account.
+      awaiting_connection: 请先在上方 OAuth 部分连接您的账户，然后重新加载此页面。
+      connection_broken: OAuth 连接已失效。请在 OAuth 部分重新连接，然后重新加载此页面。
+      unavailable: 选项加载失败。详情请查看插件日志。
+      credentials_rejected: 这些凭据被拒绝了。请检查后重新加载此页面。
+      no_homey: 此 Athom 账户下没有找到 Homey。请先在 Homey App 里添加，然后重新加载此页面。
+      mazevo_rooms_forbidden: 此 API 密钥无权列出房间。请在 Mazévo 中为它开启 Building and Rooms Calls 权限组，或在下方填写房间 ID。
+      outlook_mailbox_unavailable: Microsoft 无法打开此账户的邮箱。它可能已停用、已删除，或位于您所在组织自己的 Exchange 服务器上。请询问您的 IT 团队，或连接其他 Microsoft 账户。
     delete_mashup_warning:
-      one: This plugin fills a mashup slot. Removing it leaves that slot empty.
-      other: This plugin fills %{count} mashup slots. Removing it leaves those slots empty.
-    state_cleared: Saved state cleared. The next refresh starts from scratch.
+      one: 此插件占用了一个混搭位置。移除后该位置会空出来。
+      other: 此插件占用了 %{count} 个混搭位置。移除后这些位置会空出来。
+    state_cleared: 已清除保存的状态。下次刷新将从头开始。
     index:
-      no_plugin_settings_found: You have not set up this plugin yet.
-      analytics: Analytics
-      meta_title: "%{plugin} Plugin Settings"
-      page_title: Plugins | %{company}
+      no_plugin_settings_found: 您还没有设置此插件。
+      analytics: 分析
+      meta_title: "%{plugin} 插件设置"
+      page_title: 插件 | %{company}
     health_status_banner:
-      short_heading: Plugin analytics
-      long_heading: Monitor plugin analytics and health across installs
-      degraded_short: This plugin is in a degraded state.
-      degraded_long: Plugin is in a degraded state. Please fix the issue to prevent refresh from stopping.
-      erroring_short: This plugin is currently experiencing an error.
-      erroring_long: Plugin experiencing an error. Please fix the issue to restart refresh.
-      reset_health: Reset Health
-      async_pending: An async polling request is pending. Changing the strategy cancels it.
+      short_heading: 插件分析
+      long_heading: 查看插件在各个安装上的分析数据和健康状态
+      degraded_short: 此插件运行异常。
+      degraded_long: 插件运行异常。请修复问题，以免刷新停止。
+      erroring_short: 此插件当前出错。
+      erroring_long: 插件出错。请修复问题以恢复刷新。
+      reset_health: 重置健康状态
+      async_pending: 有一个异步轮询请求尚未完成。更改策略会取消它。
     inactive_references_banner:
-      short: Referenced plugins not syncing.
-      long: 'This plugin references data from plugins that aren''t in any Playlist:'
-      hint: Add them as a hidden item to a Playlist or Mashup to ensure their data stays fresh.
+      short: 引用的插件没有同步。
+      long: 此插件引用了以下插件的数据，但它们不在任何播放列表中：
+      hint: 把它们作为隐藏项添加到播放列表或混搭中，以保持数据最新。
     uninstall_modal:
-      title: Uninstall plugin?
-      warning: This removes the plugin instance. Mind sharing why? It helps us improve TRMNL, but it's optional.
-      reason_label: Reason (optional)
-      reason_placeholder: Select a reason (optional)
-      detail_placeholder: Tell us more (optional)
-      cancel: Cancel
-      confirm: Uninstall
-      not_working_placeholder: Tell the author what didn't work so they can improve it.
+      title: 卸载插件？
+      warning: 这会移除此插件实例。方便说说原因吗？这能帮我们改进 TRMNL，不填也可以。
+      reason_label: 原因（可选）
+      reason_placeholder: 选择原因（可选）
+      detail_placeholder: 多说几句（可选）
+      cancel: 取消
+      confirm: 卸载
+      not_working_placeholder: 告诉作者哪里不好用，方便他改进。
     mcp_key:
-      title: MCP API Key
-      description: Use this key to connect AI agents (Claude Desktop, etc.) to manage this plugin's markup.
-      copy_title: Copy full key to clipboard
-      revoke: Revoke Key
-      revoke_confirm: Revoke this MCP key? Any connected agents will lose access.
-      client_config: MCP client config
-      client_config_hint_html: Add %{env_var} to your %{dotenv_file} file. Copy full key with the button above.
-      generate: Generate MCP Key
-      whole_account_html: Connect %{url} and sign in. %{guide}.
-      whole_account_guide: How to connect
-      whole_account_summary: Manage your whole account instead
+      title: MCP API 密钥
+      description: 用此密钥连接 AI 智能体（如 Claude Desktop），来管理此插件的标记。
+      copy_title: 复制完整密钥到剪贴板
+      revoke: 撤销密钥
+      revoke_confirm: 要撤销此 MCP 密钥吗？已连接的智能体都将失去访问权限。
+      client_config: MCP 客户端配置
+      client_config_hint_html: 把 %{env_var} 添加到 %{dotenv_file} 文件中。完整密钥可用上方按钮复制。
+      generate: 生成 MCP 密钥
+      whole_account_html: 连接 %{url} 并登录。%{guide}。
+      whole_account_guide: 连接方法
+      whole_account_summary: 改为管理整个账户
     linked_google_account:
-      connected: Connected %{name}. Its events now show here.
-      default_name: Another Google account
-    preview_updated_just_now: Updated just now.
+      connected: 已连接 %{name}，它的日程现在会显示在这里。
+      default_name: 另一个 Google 账户
+    preview_updated_just_now: 刚刚更新。
     icon_generation:
-      summary: Draw an icon with AI
-      hint: Describe the icon, or keep the description we wrote from your plugin. Free, and it replaces your current icon.
-      submit: Draw icon
-      generating: Drawing your icon
-      failed: We could not draw an icon. Try again, or change the description.
+      summary: 用 AI 画图标
+      hint: 描述想要的图标，或保留我们根据插件写好的描述。免费，生成后会替换当前图标。
+      submit: 画图标
+      generating: 正在画图标
+      failed: 图标没画出来。请重试，或改一下描述。
     remixes:
-      name: "%{name} Remix"
+      name: "%{name} 改编版"
       create:
-        success: "%{plugin} data is now {{ %{keyname} }}."
+        success: "%{plugin} 的数据现在是 {{ %{keyname} }}。"
     live_preview:
-      live: Live preview
-      image: Rendered image
-      invitation: Live preview shows unsaved changes as you edit.
-      explanation: Live preview renders in the browser. The rendered image is the last screen generated for the device and can differ slightly.
-      sample: Sample data
-      sample_hint: Examples show how these settings look.
-      cached: Your data
-      cached_hint: Fetched
-      partial: Your data
-      partial_hint: Some dates may be missing until you save and refresh.
-      invalid: Not updated
-      invalid_hint: Check the settings and the selected device.
-      error: Not updated
-      error_hint: The last successful preview is still shown.
-      retry: Retry
-      sizes: Sizes
-      full: Full
-      half_horizontal: Half H
-      half_vertical: Half V
-      quadrant: Quadrant
+      live: 实时预览
+      image: 渲染图
+      invitation: 实时预览会在您编辑时显示未保存的更改。
+      explanation: 实时预览在浏览器中渲染。渲染图是为设备生成的最近一张画面，两者可能略有不同。
+      sample: 示例数据
+      sample_hint: 示例展示这些设置的效果。
+      cached: 您的数据
+      cached_hint: 已获取
+      partial: 您的数据
+      partial_hint: 保存并刷新之前，部分日期可能缺失。
+      invalid: 未更新
+      invalid_hint: 请检查设置和所选设备。
+      error: 未更新
+      error_hint: 仍显示上一次成功的预览。
+      retry: 重试
+      sizes: 尺寸
+      full: 全屏
+      half_horizontal: 横向半屏
+      half_vertical: 纵向半屏
+      quadrant: 四分之一
     test_request:
-      button: Test request
-      missing_url: Add a Polling URL first.
-      rate_limited: Too many test requests. Try again in a minute.
-      sent: 'Sent:'
-      received: 'Received:'
+      button: 测试请求
+      missing_url: 请先添加轮询 URL。
+      rate_limited: 测试请求太多了，请一分钟后再试。
+      sent: 已发送：
+      received: 已收到：
     missing_composition:
-      message: No composition yet — this plugin won't display on this device until you add one.
+      message: 还没有布局组合。添加之前，此插件不会在这台设备上显示。
     outlook_meeting_rooms:
-      prompt: Looking for a meeting room?
-      request: Request access
-      approval_note: "(needs approval from a Microsoft 365 admin)"
-      pending_title: Waiting for meeting room approval
-      pending_body: A Microsoft 365 admin needs to approve access to your company's rooms. Send them this link.
-      copy_admin_link: Copy link for my admin
-      check_again: Check again
-      granted: Meeting room access granted
-      admin_approved: Meeting room access approved. You can close this tab.
+      prompt: 在找会议室？
+      request: 申请访问
+      approval_note: （需要 Microsoft 365 管理员批准）
+      pending_title: 等待批准会议室访问
+      pending_body: 需要 Microsoft 365 管理员批准访问贵公司的会议室。请把这个链接发给管理员。
+      copy_admin_link: 复制给管理员的链接
+      check_again: 再次检查
+      granted: 已获得会议室访问权限
+      admin_approved: 会议室访问已批准，可以关闭此标签页了。
     recipe_review:
-      title: trmy's review
-      modal_title: Want a quick check before you submit?
-      modal_intro: Ultimately, the review is done by humans on our support team. To raise your chances of a quick and easy approval, we share our internal review agent, trmy. It runs your plugin through the trmnlp tests on TRMNL OG and TRMNL X, in landscape and portrait and with each option, to make sure it gives people a good experience. trmy replies on a page here, and we email you the link, usually within an hour.
-      page_intro: Ultimately, the review is done by humans on our support team. trmy, our internal review agent, runs your plugin through the trmnlp tests and points out what our reviewers usually ask about, so your approval goes quickly. When you're happy, submit, and a person on our team takes it from there.
-      how_it_works: How it works
-      ask: Ask trmy
-      ask_again: Ask trmy again
-      note_label: Anything trmy should look at? (optional)
-      note_placeholder: I made the X text bigger and fixed portrait.
-      open: trmy is checking your recipe. We'll email you when it's done.
-      answered: trmy has replied.
-      read: Read trmy's review
-      your_note: You asked
+      title: trmy 的审查
+      modal_title: 提交前想先快速检查一下吗？
+      modal_intro: 最终审核由我们支持团队的真人完成。为了让审核更快、更顺利，我们开放了内部审查智能体 trmy。它会在 TRMNL OG 和 TRMNL X 上、横屏和竖屏、每个选项下用 trmnlp 测试跑一遍您的插件，确保大家用起来体验良好。trmy 会在这里的页面上回复，并把链接发到您的邮箱，通常在一小时内。
+      page_intro: 最终审核由我们支持团队的真人完成。我们的内部审查智能体 trmy 会用 trmnlp 测试跑一遍您的插件，指出审核人员通常会问的地方，让审核更快通过。您满意后就提交，之后由我们团队的人接手。
+      how_it_works: 工作方式
+      ask: 请 trmy 审查
+      ask_again: 再请 trmy 审查
+      note_label: 有什么想让 trmy 重点看的吗？（可选）
+      note_placeholder: 我把 X 上的文字调大了，还修了竖屏。
+      open: trmy 正在检查您的配方，完成后会发邮件通知您。
+      answered: trmy 已回复。
+      read: 查看 trmy 的审查
+      your_note: 您的提问
       trmy: trmy
-      failed: trmy couldn't review this one. You can ask again, or submit when you're ready and a person on our team will look at it.
-      empty: You haven't asked trmy yet.
-      rate_limited: That's a lot of reviews for one day. Try again tomorrow.
-      back: Back to your plugin
-      modal_title_required: trmy reviews each recipe before you submit
-      modal_intro_required: trmy, our internal review agent, runs your plugin through the trmnlp tests on TRMNL OG and TRMNL X, in landscape and portrait. Once trmy finds nothing that holds it back, you can submit, and a person on our support team takes it from there. trmy replies on a page here, and we email you the link, usually within an hour.
-      gate_closed: Ask trmy to review your latest version first. You can submit once trmy finds nothing that holds your recipe back, or once you tell us why you'd keep something as it is.
-      changed_since: You changed your recipe after this review. Ask trmy again before you submit.
-      passed: trmy found nothing that holds your recipe back. You can submit it now.
-      held: trmy asks for the changes above before you submit. Make them and ask again, or tell us below why you'd keep something as it is.
-      justification_label: Why keep it as it is?
-      justification_placeholder: The X text is smaller on purpose, so the whole week fits on one screen.
-      justification_submit: Save my reason
-      your_reason: Your reason. You can submit now, and our team reads it with your recipe.
-      failed_too_large: trmy couldn't review this one because the recipe holds more than %{size} kB of text, which is more than trmy can check. Make it smaller and ask again, or submit when you're ready and a person on our team will look at it.
+      failed: trmy 没能审查这个配方。您可以再请它审查一次，或者准备好后直接提交，我们团队会有人来看。
+      empty: 您还没请 trmy 审查过。
+      rate_limited: 今天的审查次数太多了，请明天再试。
+      back: 返回您的插件
+      modal_title_required: 每个配方提交前都要经过 trmy 审查
+      modal_intro_required: 我们的内部审查智能体 trmy 会在 TRMNL OG 和 TRMNL X 上、横屏和竖屏下，用 trmnlp 测试跑一遍您的插件。trmy 没发现阻碍发布的问题后，您就可以提交，之后由我们支持团队的人接手。trmy 会在这里的页面上回复，并把链接发到您的邮箱，通常在一小时内。
+      gate_closed: 请先让 trmy 审查您的最新版本。trmy 没发现阻碍配方发布的问题，或者您说明了某处为什么要保持原样之后，就可以提交。
+      changed_since: 这次审查之后您改过配方。提交前请再请 trmy 审查一次。
+      passed: trmy 没发现阻碍配方发布的问题，现在就可以提交。
+      held: trmy 希望您先完成上面的修改再提交。改完后再请它审查，或在下方说明某处为什么要保持原样。
+      justification_label: 为什么保持原样？
+      justification_placeholder: X 上的文字故意调小了，这样一整周能放在一屏里。
+      justification_submit: 保存我的理由
+      your_reason: 您的理由。现在可以提交了，我们团队审核配方时会一起看。
+      failed_too_large: 这个配方的文本超过 %{size} kB，超出 trmy 能检查的范围，所以没能审查。请精简后再请它审查，或者准备好后直接提交，我们团队会有人来看。
     data_flow:
-      title: Data flow
-      markup: Markup
+      title: 数据流
+      markup: 标记
     ai_transform:
-      no_route: Add an API key in Account → Agent, or connect a TRMNL device, to run this plugin's prompt.
-      api_key_refused: "%{provider} refused your API key. Check it in Account → Agent."
-      out_of_credit: Out of AI credit. Your device shows a reminder until you reload credit.
-      empty_reply: The model sent an empty reply. This plugin kept its last screen.
-      truncated: The reply ran past %{max_tokens} tokens and was cut off. This plugin kept its last screen.
-      front_matter_not_a_map: The prompt's front matter must be a list of options, one per line.
-      front_matter_not_yaml: 'The prompt''s front matter is not valid YAML: %{error}'
-      unknown_option: 'The prompt''s front matter has an option this plugin does not know: %{options}. It knows schema, max_tokens and format.'
-      unknown_format: The prompt's format must be json or text, not %{value}.
-      credit_left: 'AI credit: %{amount} left'
-      reload: Reload
+      no_route: 请在“账户 → AI 智能体”中添加 API 密钥，或连接一台 TRMNL 设备，才能运行此插件的提示词。
+      api_key_refused: "%{provider} 拒绝了您的 API 密钥。请在“账户 → AI 智能体”中检查。"
+      out_of_credit: AI 额度已用完。充值额度之前，您的设备会一直显示提醒。
+      empty_reply: 模型返回了空回复。此插件保留了上一张画面。
+      truncated: 回复超过 %{max_tokens} 个 token，被截断了。此插件保留了上一张画面。
+      front_matter_not_a_map: 提示词的 front matter 必须是选项列表，每行一个。
+      front_matter_not_yaml: 提示词的 front matter 不是有效的 YAML：%{error}
+      unknown_option: 提示词的 front matter 中有此插件不认识的选项：%{options}。它支持 schema、max_tokens 和 format。
+      unknown_format: 提示词的 format 必须是 json 或 text，不能是 %{value}。
+      credit_left: AI 额度：剩余 %{amount}
+      reload: 充值
     row:
-      degraded: Degraded
-      erroring: Stopped
-      recipe_degraded: Recipe degraded
-      recipe_erroring: Recipe stopped
-      fork: Fork
-      instance: Instance %{id}
-      read_only: Read Only
-      recipe_master: Recipe Master
+      degraded: 运行异常
+      erroring: 已停止
+      recipe_degraded: 配方运行异常
+      recipe_erroring: 配方已停止
+      fork: 分支
+      instance: 实例 %{id}
+      read_only: 只读
+      recipe_master: 配方母版
     api_endpoint_picker:
-      adapted_from: Adapted from
-      api_page_html: API Page &rarr;
-      back_to_search_html: "&larr; Back to search"
-      browse: Browse third-party APIs
-      docs_html: Docs &rarr;
-      example_endpoints: Example Endpoints
-      outdated_warning: Some endpoints may be outdated or require registration.
-      search_placeholder: Search APIs (e.g. weather, crypto, news)...
+      adapted_from: 改编自
+      api_page_html: API 页面 &rarr;
+      back_to_search_html: "&larr; 返回搜索"
+      browse: 浏览第三方 API
+      docs_html: 文档 &rarr;
+      example_endpoints: 示例端点
+      outdated_warning: 部分端点可能已过时或需要注册。
+      search_placeholder: 搜索 API（如天气、加密货币、新闻）...
     descriptions:
-      example: 'Example: %{example}'
-      more_options: "+ %{count} more"
+      example: 示例：%{example}
+      more_options: + 另外 %{count} 个
     featured_image:
-      description: For marketplace and recipe pages.
-      generate: Generate marketplace preview
-      generating: Generating preview…
-      label: Featured Image
-      plugin_description: Preview shown to users before they install your plugin.
-      plugin_label: Plugin Featured Image
-      remove_confirm: Remove featured image?
+      description: 用于插件市场和配方页面。
+      generate: 生成插件市场预览图
+      generating: 正在生成预览图…
+      label: 封面图
+      plugin_description: 用户安装您的插件前看到的预览图。
+      plugin_label: 插件封面图
+      remove_confirm: 要移除封面图吗？
     featured_images:
-      generating: Generating marketplace preview…
+      generating: 正在生成插件市场预览图…
       remove_featured_image:
-        error: Something went wrong removing the featured image.
-        nothing_to_remove: No featured image to remove.
-        success: Featured image removed.
+        error: 移除封面图时出错了。
+        nothing_to_remove: 没有可移除的封面图。
+        success: 封面图已移除。
       set_plugin_featured_image:
-        forbidden: You don't have permission to set the featured image for this plugin.
+        forbidden: 您没有权限为此插件设置封面图。
     field:
-      clear_location: Clear location
-      import_selected: Import Selected
-      no_photos_selected: No photos selected yet.
-      perform: Perform
-      photos_expire_on: Google shares these photos until %{date}, then you pick again.
-      photos_expired: Google stopped sharing these photos. Pick them again to bring them back.
-      photos_selected: Photos currently selected.
-      pick_photos: Pick Photos
-      save_first: "(Save this plugin first)"
-      save_first_to_pick_photos: Save this plugin first, then pick photos.
-      save_first_to_reveal: Save this plugin first to reveal your %{field}.
-      secret_is_set: Secret is set. Leave blank to keep current value.
-      select_or_search: Select or search...
-      show_password: Show password
-      stored: 'Stored: %{value}'
-      xhr_endpoint_oauth_gap_html: This dropdown uses <code>endpoint</code>, which runs in the browser and can't send your OAuth token. To call an authenticated API, use a <code>remote:</code> block instead.
+      clear_location: 清除位置
+      import_selected: 导入所选
+      no_photos_selected: 还没有选择照片。
+      perform: 执行
+      photos_expire_on: Google 会共享这些照片到 %{date}，之后需要重新选择。
+      photos_expired: Google 已停止共享这些照片。重新选择即可恢复。
+      photos_selected: 当前已选择的照片。
+      pick_photos: 选择照片
+      save_first: （请先保存此插件）
+      save_first_to_pick_photos: 请先保存此插件，再选择照片。
+      save_first_to_reveal: 请先保存此插件，才能显示您的 %{field}。
+      secret_is_set: 密钥已设置。留空则保留当前值。
+      select_or_search: 选择或搜索...
+      show_password: 显示密码
+      stored: 已保存：%{value}
+      xhr_endpoint_oauth_gap_html: 此下拉菜单使用 <code>endpoint</code>，它在浏览器中运行，无法发送您的 OAuth 令牌。要调用需要认证的 API，请改用 <code>remote:</code> 块。
     google_photos:
       import_session:
-        no_picked_media: No picked media found for this session
+        no_picked_media: 此会话中没有找到已选择的媒体
     mcp_keys:
       create:
-        success: MCP key generated.
+        success: MCP 密钥已生成。
       destroy:
-        success: MCP key revoked.
+        success: MCP 密钥已撤销。
     missing_markup_banner:
-      add_markup: Add markup
-      message: No layout yet — this plugin won't display until you add markup.
+      add_markup: 添加标记
+      message: 还没有布局。添加标记之前，此插件不会显示。
     multi_string_field:
-      add_another: Add another
-      add_another_label: Add another %{field} input
-      help: Enter values one per line. Commas are not allowed in individual values.
-      inputs_label: "%{field} inputs"
-      remove_input: Remove this input
+      add_another: 再添加一个
+      add_another_label: 再添加一个 %{field} 输入框
+      help: 每行输入一个值。单个值中不能包含逗号。
+      inputs_label: "%{field} 输入框"
+      remove_input: 移除此输入框
     oauth_cards:
-      authorize_with_account: Click below to authorize access with your account.
-      configuration_incomplete: OAuth Configuration Incomplete
-      configuration_incomplete_hint: Fill in Client ID, Client Secret, Authorization URL, and Token URL in the settings above to enable OAuth.
-      connection_settings: Connection Settings
-      connection_settings_hint: Required by %{provider} to connect to your specific account.
-      credentials_configured: Your OAuth credentials are configured. Click below to authorize access.
-      link_account_optional: Link account (optional)
-      link_account_optional_hint: Connect your %{plugin} account to pull data from the cloud — or skip this and push data directly using the Push URL above.
-      using_recipe_app: Using recipe's OAuth app
+      authorize_with_account: 点击下方，用您的账户授权访问。
+      configuration_incomplete: OAuth 配置不完整
+      configuration_incomplete_hint: 请在上方设置中填写 Client ID、Client Secret、Authorization URL 和 Token URL，以启用 OAuth。
+      connection_settings: 连接设置
+      connection_settings_hint: "%{provider} 需要这些信息来连接到您的账户。"
+      credentials_configured: OAuth 凭据已配置。点击下方授权访问。
+      link_account_optional: 关联账户（可选）
+      link_account_optional_hint: 连接您的 %{plugin} 账户，从云端拉取数据；也可以跳过，直接用上方的推送 URL 推送数据。
+      using_recipe_app: 正在使用配方的 OAuth 应用
     oauth_connection_status:
-      authorization_url_error: We could not build an authorization URL from these settings. Check that the Authorization URL above is a single valid URL, and that every connection config field it references has a value.
-      broken: OAuth Connection Broken
-      broken_hint: The provider is rejecting our attempts to refresh your access token, so data fetches and option dropdowns are failing. Reconnect to authorize again.
-      connect: Connect with OAuth
-      connected: OAuth Connected
-      connected_hint_html: Use <code class="bg-gray-100 dark:bg-gray-700 px-1 py-0.5 rounded">{{ oauth_access_token }}</code> and <code class="bg-gray-100 dark:bg-gray-700 px-1 py-0.5 rounded">{{ oauth_client_id }}</code> in your polling headers for authenticated requests.
-      disconnect: Disconnect OAuth
-      disconnect_confirm: Are you sure you want to disconnect OAuth?
-      not_connected: OAuth Not Connected
-      provider_error: 'Provider error:'
-      reconnect: Reconnect with OAuth
+      authorization_url_error: 无法根据这些设置生成授权 URL。请检查上方的 Authorization URL 是否为单个有效 URL，以及它引用的每个连接配置字段是否都已填写。
+      broken: OAuth 连接已失效
+      broken_hint: 服务商拒绝了我们刷新您的访问令牌的请求，因此数据获取和下拉选项都会失败。请重新连接以再次授权。
+      connect: 使用 OAuth 连接
+      connected: OAuth 已连接
+      connected_hint_html: 在轮询请求头中使用 <code class="bg-gray-100 dark:bg-gray-700 px-1 py-0.5 rounded">{{ oauth_access_token }}</code> 和 <code class="bg-gray-100 dark:bg-gray-700 px-1 py-0.5 rounded">{{ oauth_client_id }}</code> 发送需要认证的请求。
+      disconnect: 断开 OAuth
+      disconnect_confirm: 确定要断开 OAuth 吗？
+      not_connected: OAuth 未连接
+      provider_error: 服务商错误：
+      reconnect: 重新使用 OAuth 连接
     oauth_provider_select_field:
-      not_working: Provider not working?
-      prompt: "-- Select Provider (or Custom) --"
-      report_broken: Report broken provider
-      request_new: Request new provider
-      search_placeholder: Search providers...
+      not_working: 服务商无法使用？
+      prompt: "-- 选择服务商（或自定义）--"
+      report_broken: 报告服务商故障
+      request_new: 申请新的服务商
+      search_placeholder: 搜索服务商...
     private_plugin_oauth:
       disconnect:
-        invalid_request: Invalid request
-        success: OAuth disconnected
+        invalid_request: 无效请求
+        success: OAuth 已断开
       redirect:
-        success: OAuth connected successfully!
+        success: OAuth 连接成功！
     redirect:
-      authorization_failed: Authorization failed. Please try connecting again.
+      authorization_failed: 授权失败，请重新连接。
     reset_health:
-      success: Plugin health reset successfully.
+      success: 插件健康状态已重置。
     setting_field:
-      enable: Enable
-      loading: Loading...
-      yaml_valid: YAML looks good.
-      source_plugin_missing_html: Add %{link} first, then pick it here.
+      enable: 启用
+      loading: 加载中...
+      yaml_valid: YAML 格式正确。
+      source_plugin_missing_html: 请先添加 %{link}，再到这里选择。
     recipe_source:
-      changed_since_copy: The recipe has changed since you copied it.
-      differs_from_recipe: Your copy is different from the recipe.
-      see_changes: See what changed
+      changed_since_copy: 您复制之后，配方有了改动。
+      differs_from_recipe: 您的副本与配方不同。
+      see_changes: 查看改动
     recipe_update:
-      title: Recipe changes
-      back: Back to settings
-      intro_since_copy: What the recipe changed since you copied it. Taking a change keeps your own edits.
-      intro_differs: How your copy differs from the recipe.
-      up_to_date: Your copy has every change from the recipe.
-      take_all: Take all changes
-      take: Take these changes
-      replace: Use the recipe's version
-      recipe_changes: What the recipe changed
-      your_changes: What you changed
-      no_line_changes: No changed lines to show.
-      own_unchanged: You have not changed this file.
-      own_changed: You changed this file too. Taking the recipe's changes keeps yours.
-      conflict: You and the recipe changed the same lines, so the two cannot be put together. You can use the recipe's version instead, and undo it from the editor's history.
-      no_copy: Your copy is older than the record of what you copied, so this shows your version against the recipe's. Using the recipe's version replaces yours, and you can undo it from the editor's history.
+      title: 配方改动
+      back: 返回设置
+      intro_since_copy: 您复制之后配方改了哪些内容。采纳改动会保留您自己的修改。
+      intro_differs: 您的副本与配方有哪些不同。
+      up_to_date: 您的副本已包含配方的全部改动。
+      take_all: 采纳全部改动
+      take: 采纳这些改动
+      replace: 使用配方的版本
+      recipe_changes: 配方的改动
+      your_changes: 您的改动
+      no_line_changes: 没有可显示的改动行。
+      own_unchanged: 您没有改过这个文件。
+      own_changed: 您也改过这个文件。采纳配方的改动会保留您的修改。
+      conflict: 您和配方改了相同的行，无法合并。您可以改用配方的版本，之后可在编辑器的历史记录中撤销。
+      no_copy: 您的副本比复制时的记录还旧，所以这里显示的是您的版本与配方版本的对比。使用配方的版本会替换您的版本，之后可在编辑器的历史记录中撤销。
       results:
-        merged: Took the recipe's changes to %{file}.
-        replaced: "%{file} now uses the recipe's version."
-        conflict: "%{file} has changes that clash with yours. Nothing was saved."
-        not_mergeable: "%{file} can only use the recipe's version."
-        unchanged: "%{file} has no changes to take."
+        merged: 已把配方对 %{file} 的改动合并进来。
+        replaced: "%{file} 现在使用配方的版本。"
+        conflict: "%{file} 的改动与您的修改冲突，未保存任何内容。"
+        not_mergeable: "%{file} 只能使用配方的版本。"
+        unchanged: "%{file} 没有可采纳的改动。"
         taken_all:
-          one: Took the recipe's changes to 1 file.
-          other: Took the recipe's changes to %{count} files.
+          one: 已采纳配方对 1 个文件的改动。
+          other: 已采纳配方对 %{count} 个文件的改动。
       files:
-        markup_full: Full
-        markup_half_horizontal: Half horizontal
-        markup_half_vertical: Half vertical
-        markup_quadrant: Quadrant
-        markup_shared: Shared markup
-        transform_js: Transform script
-        tidbyt_canvas: Tidbyt canvas
-        vestaboard_canvas: Vestaboard canvas
+        markup_full: 全屏
+        markup_half_horizontal: 横向半屏
+        markup_half_vertical: 纵向半屏
+        markup_quadrant: 四分之一
+        markup_shared: 共享标记
+        transform_js: 转换脚本
+        tidbyt_canvas: Tidbyt 画布
+        vestaboard_canvas: Vestaboard 画布
     wall_picture:
-      share: Share on a wall
-      hint: Make a public page with this screen on a TRMNL on a wall, to post where you like.
-      confirm_button: Make public page
-      confirm: This makes a public page with this screen on it. Anyone with the link can see it, and search engines may index it.
-      making: Making picture…
+      share: 挂墙分享
+      hint: 生成一个公开页面，把这张画面放在挂在墙上的 TRMNL 里展示，想发到哪里都行。
+      confirm_button: 生成公开页面
+      confirm: 这会生成一个显示此画面的公开页面。任何拿到链接的人都能看到，搜索引擎也可能收录。
+      making: 正在生成图片…
     wall_shares:
       create:
-        not_landscape: This screen is portrait or turned on its side, so it does not fit the wall photo yet.
+        not_landscape: 此画面是竖屏或经过旋转，暂时放不进墙面照片。
   recipes:
     index:
       newest_to_oldest: 从新到旧
