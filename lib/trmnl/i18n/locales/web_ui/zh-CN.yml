@@ -1691,7 +1691,7 @@ zh-CN:
       repeat_screen: 重复当前画面
       repeat_screen_hint: 每次唤醒都用最新数据再次显示当前画面，直到您按下按钮。
     playlist_item:
-      adjust_schedule: 调整定时
+      adjust_schedule: 调整排期
       delete: 确定要移除此项吗？插件仍保持连接，只是不再在设备上显示。
       displayed_now: 正在显示
       not_displayed_yet: 尚未显示
@@ -1707,22 +1707,22 @@ zh-CN:
         source_plugin: 来源插件
       force_refresh: 立即刷新
       next_shown: 下次显示：%{time}
-      next_shown_overdue: 已超时，设备下次联网时就会显示
+      next_shown_overdue: 已错过原定显示时间，设备下次联网时显示
       next_render: 下次渲染：%{time}
-      render_overdue: 自 %{time} 起有一次渲染已超时
-      no_next_render: 在那之前不会渲染，%{reason}
+      render_overdue: 渲染已延迟，原定时间为 %{time}
+      no_next_render: 在此之前不会渲染（%{reason}）
       configure: 配置
       more_options: 更多选项
       select_item: 选择 %{title}
       preview_item: 预览 %{name}
-      repeat_screen: 重复这个画面
+      repeat_screen: 重复显示此画面
     create:
-      success: 播放列表创建成功
-      error: 创建播放列表错误
+      success: 播放列表已更新
+      error: 更新播放列表失败
       error_adding: 添加到播放列表时出错
     destroy:
-      error: 删除播放列表错误
-      success: 播放列表删除成功
+      error: 从播放列表移除此项时出错
+      success: 已从播放列表移除插件
     toggle_visibility:
       success: 成功%{change}此项
     duplicate:
@@ -1737,33 +1737,33 @@ zh-CN:
       placeholder: 请先配置此播放列表项，再刷新
       global: 全局插件按自己的排期为所有人渲染。
     status:
-      error: 未在刷新
+      error: 已停止刷新
       setup: 需要设置
       now: 正在显示
       hidden: 已隐藏
       skipped: 被插件跳过
       out_of_schedule: 不在排期内
-      important_active: 重要项显示中
+      important_active: 「重要」项显示中
       stale: 内容过时
       pending: 尚未渲染
-      hidden_by_important: 被重要项挡住
+      hidden_by_important: 因「重要」项而隐藏
       repeated: 重复显示中
     status_description:
-      error: 连续多次失败后已停止刷新。打开它的设置来修复。
+      error: 多次刷新失败后已停止。请打开此项的设置进行修复。
       setup: 完成此项的配置后，它才能在设备上显示。
       now: 这是设备上此刻显示的画面。
       hidden: 您隐藏了此项，所以它不参与轮播。
       skipped: 插件要求跳过此项。
       out_of_schedule: 当前不在您给此项设置的排期内。
-      important_active: 这个时段现在由一个重要项占用。
+      important_active: 当前时段由标记为「重要」的项目占用。
       stale: 智能跳过正在跳过此项：它的画面已经有一段时间没更新了。
       pending: 设备下次联网时开始第一次渲染。
-      hidden_by_important: 此设备醒着的每个小时都排了重要项，所以此项永远不会显示。
+      hidden_by_important: 设备唤醒的每个小时都排了「重要」画面，所以此项不会显示。
       repeated: 「重复当前画面」已开启，设备每次唤醒都会再次显示这个画面。在页面顶部关闭「重复当前画面」即可恢复轮播。
     schedule:
       always: 始终显示
       important_title: 重要
-      important_description: 在排期时段内，只和其他重要画面一起轮播。
+      important_description: 在此项的排期时段内，设备只显示标记为「重要」的画面。
       date_range:
         between: '%{start} 至 %{end}'
         from: 从 %{start} 起
@@ -1780,8 +1780,8 @@ zh-CN:
         destroy: 已从播放列表移除所选项
         refresh_interval: 刷新率已更新
         refresh_interval_skipped:
-          one: 刷新率已更新，但有 1 项没有刷新率，未更改。Alias 插件请在该项的排期里设置显示时长。
-          other: 刷新率已更新，但有 %{count} 项没有刷新率，未更改。Alias 插件请在该项的排期里设置显示时长。
+          one: 刷新率已更新，跳过了 1 个没有刷新率的项目。Alias 插件请在该项的排期里设置显示时长。
+          other: 刷新率已更新，跳过了 %{count} 个没有刷新率的项目。Alias 插件请在该项的排期里设置显示时长。
       error: 批量操作失败
       refresh_rate: 刷新率
       selected: 已选择
@@ -1795,28 +1795,28 @@ zh-CN:
       times:
         one: 1 次
         other: '%{count} 次'
-      nothing: '%{duration}没有内容可显示'
+      nothing: '%{duration}内无内容可显示'
       asleep_segment: 睡眠中
       nothing_segment: 没有内容可显示
       segment: '%{item}，持续 %{duration}'
       window_hours: 未来 %{count} 小时
-      window_label: 预览多长时间
+      window_label: 预览时长
       window_option: '%{count} 小时'
       render_marker: 渲染
       asleep_window: 睡眠中 %{from} → %{to}（%{duration}）
-      then_switches: 之后从%{day} %{time} 起按已保存的切换规则换成 %{name}。
+      then_switches: 之后设备会在%{day} %{time} 按已保存的切换规则换成 %{name}。
     action_items:
       no_plugins_available: 没有可用的插件
     appearance:
       invalid:
         font_family: 字体无效
         palette_id: 调色板无效
-        text_scale: 文字缩放无效
+        text_scale: 文字大小无效
         theme: 主题无效
       updated:
         font_family: 字体已更新
         palette_id: 调色板已更新
-        text_scale: 文字缩放已更新
+        text_scale: 文字大小已更新
         theme: 主题已更新
     mashup_grid_editor_modal:
       continue: 继续
@@ -1849,16 +1849,16 @@ zh-CN:
       switch_playlist_label: 已保存的播放列表
       switch_time_label: 开始时间
       switch_days_label: 星期
-      add_switch: 添加切换
+      add_switch: 添加切换规则
       remove_switch: 移除
       switch_yearly_summary: 每年 %{date} 至 %{until}，%{time} 起
       on_device_badge: 在这台设备上
       update: 用当前播放列表更新
       update_confirm: 用当前播放列表替换 %{name} 里的内容？
       restore_question: '%{device} 现在显示的播放列表要怎么处理？'
-      keep_in_current: 存进 %{name}
+      keep_in_current: 保存到 %{name}
       keep_as_new: 另存为新的播放列表
-      keep_as_new_name: '%{name} 之前'
+      keep_as_new_name: 切换到 %{name} 之前
       discard_changes: 不保存
       schedule_link: 按设定时间在已保存的播放列表之间切换
       schedule_button: 自动切换
@@ -1868,7 +1868,7 @@ zh-CN:
       switch_repeats_yearly: 每年
       switch_date_label: 开始日期
       switch_until_label: 结束日期
-      switch_yearly_hint: 每周切换规则会暂停到结束日期，之后每周的播放列表恢复。
+      switch_yearly_hint: 年度切换时段内暂停按周切换，结束日期过后，设备切回每周规则指定的播放列表。
   plugins:
     index:
       title: 插件
