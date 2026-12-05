@@ -453,14 +453,14 @@ ko:
     asana:
       due: due %{date}
     beehiiv:
-      click_rate: Click Rate
-      clicks: Clicks
-      open: Open
-      open_rate: Open Rate
-      recipients: Recipients
-      spam_complaints: Spam Complaints
-      subject: Subject
-      unsubscribes: Unsubscribes
+      click_rate: 클릭률
+      clicks: 클릭수
+      open: 오픈수
+      open_rate: 오픈율
+      recipients: 수신자 수
+      spam_complaints: 스팸 신고
+      subject: 제목
+      unsubscribes: 수신 거부
     bible_verses:
       daily_scripture: Daily Scripture
       word_of_god: Word of God
@@ -480,17 +480,17 @@ ko:
     coinmarketcap:
       daily_change: Daily Change
     convertkit_analytics:
-      account_dashboard: Account dashboard
-      click_rate: Click rate
-      clicks: Clicks
-      metric: Metric
-      open_rate: Open rate
-      products_sold: Products Sold
-      recipients: Recipients
-      status: Status
-      subscribers: Subscribers
-      unsubscribes: Unsubscribes
-      value: Value
+      account_dashboard: 계정 대시보드
+      click_rate: 클릭률
+      clicks: 클릭수
+      metric: 지표
+      open_rate: 오픈율
+      products_sold: 판매된 상품
+      recipients: 수신자 수
+      status: 상태
+      subscribers: 구독자 수
+      unsubscribes: 수신 거부
+      value: 값
     days_left_retirement:
       progress: Progress
       title: Progress To Retirement
@@ -633,15 +633,15 @@ ko:
         other: "%{count}-Month Change"
       net_worth: Net Worth
     mailchimp_analytics:
-      clicks: Clicks
-      emails_sent: Emails Sent
-      growth_history: Mailchimp Growth History
-      hard_bounce: Hard Bounce
-      open_rate: Open Rate
-      soft_bounce: Soft Bounce
-      subscribers: Subscribers
-      unique_opens: Unique Opens
-      unsubscribers: Unsubscribers
+      clicks: 클릭수
+      emails_sent: 발송 이메일 수
+      growth_history: Mailchimp 구독자 증가 추이
+      hard_bounce: 하드 바운스
+      open_rate: 오픈율
+      soft_bounce: 소프트 바운스
+      subscribers: 구독자 수
+      unique_opens: 고유 오픈수
+      unsubscribers: 수신 거부자 수
     managed_display:
       needs_setup:
         description: Assign this device to a room in your TRMNL apps.
@@ -660,14 +660,14 @@ ko:
         other: "%{comments} comments"
       volume_bet: "%{volume} bet"
     postmark_analytics:
-      bounce_rate: Bounce Rate
-      bounced: Bounced
-      clicks: Clicks
-      emails_sent: Emails Sent
-      errors: Errors
-      open_rate: Open Rate
-      spam_complaints: Spam Complaints
-      unique_opens: Unique Opens
+      bounce_rate: 반송률
+      bounced: 반송
+      clicks: 클릭수
+      emails_sent: 발송 이메일 수
+      errors: 오류
+      open_rate: 오픈율
+      spam_complaints: 스팸 신고
+      unique_opens: 고유 오픈수
     private_plugin:
       view_not_available: "%{view} view not available."
     product_hunt:
