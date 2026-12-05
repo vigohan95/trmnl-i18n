@@ -2012,8 +2012,8 @@ zh-CN:
       force_refresh_click_here: 点击此处
       force_refresh_click_here_hint: 立即生成新画面
       force_refresh_not_possible: 此插件无法强制刷新，因为 TRMNL 服务器不执行图像处理。__点击此处__了解如何测试您的实例。
-      health_notifications: 健康提醒
-      health_notifications_hint: 此插件多次失败后停止刷新时，或刚开始失败时，给您发邮件。同一次故障的同一状态最多发一封。
+      health_notifications: 插件健康提醒
+      health_notifications_hint: 插件刚出现刷新失败，或多次失败后停止刷新时，您会收到邮件。同一次故障中，每种状态最多发一封。
       health_notifications_checkbox: 此插件开始失败时给我发邮件
       learn_more: 了解更多
       learn_more_recipe_author: 需要帮助？请在 Discord 上联系 %{recipe_author}。
@@ -2089,16 +2089,16 @@ zh-CN:
       learn_more_recipe_long: 此插件为社区配方，不由 TRMNL 维护。
       learn_more_third_party_short: 注意：此插件由第三方提供。
       learn_more_third_party_long: 此插件由第三方提供，不由 TRMNL 维护。
-      polling_inherited_hint: 留空则使用配方作者的值。填写后使用您自己的值；设置了自己的 URL 后，作者的请求头和请求体不再生效。
-      refresh_rate_floor_by_author: 配方作者把安装的刷新率限制为 %{refresh_rate}。
-      refresh_rate_floor_by_owner: 受下方“最快刷新率”设置限制，为 %{refresh_rate}。
+      polling_inherited_hint: 此字段留空时沿用配方作者的设置，填写后使用您自己的值。设置自己的轮询 URL 后，将不再沿用作者的请求头和请求体。
+      refresh_rate_floor_by_author: 配方作者为已安装的副本设定了刷新率上限，最快 %{refresh_rate}。
+      refresh_rate_floor_by_owner: 受下方“最快刷新率”设置限制，刷新率最高为 %{refresh_rate}。
       parse_empty: 没有渲染出内容。请检查 Liquid 条件是否和保存的值一致。下拉选择保存的选项是小写的。
       use_existing_connection: 或使用您已连接的账户
       use_connection_from: 使用 %{name} 的连接
       uses_connection_from: 使用 %{name} 的连接。
       connect_another_google_account: 连接另一个 Google 账户
       save_to_use_connection: 点击保存，完成关联此账户。
-      connection_names_and_more: "%{names} 等 %{count} 个"
+      connection_names_and_more: "%{names}，另有 %{count} 个"
       use_different_account: 使用其他账户
       error_summary_title: 请修正以下字段后再保存：
       lat_lon_pick_place: 从列表中选择一个地点
@@ -2130,8 +2130,8 @@ zh-CN:
       required_fields_missing: 请填写 %{fields}，完成此插件的设置。
       oauth_disconnected: 设置已保存。授权范围有变，OAuth 已断开，请重新连接。
       removed_options_in_use:
-        one: 已保存。有 1 个安装仍在使用您删除的 %{values}。除非模板仍能处理它，否则其画面可能出错。
-        other: 已保存。有 %{count} 个安装仍在使用您删除的 %{values}。除非模板仍能处理它，否则这些画面可能出错。
+        one: 已保存。有 1 个已安装的副本仍在使用您删除的 %{values}。除非模板仍能处理它，否则其画面可能出错。
+        other: 已保存。有 %{count} 个已安装的副本仍在使用您删除的 %{values}。除非模板仍能处理它，否则这些画面可能出错。
     add_to_playlist:
       added_to_device: 已添加到 %{device} 的播放列表
     refresh_already_in_progress: 已有一次刷新正在进行，画面很快就会更新。
@@ -2154,7 +2154,7 @@ zh-CN:
       page_title: 插件 | %{company}
     health_status_banner:
       short_heading: 插件分析
-      long_heading: 查看插件在各个安装上的分析数据和健康状态
+      long_heading: 查看插件在各个插件实例上的分析数据和健康状态
       degraded_short: 此插件运行异常。
       degraded_long: 插件运行异常。请修复问题，以免刷新停止。
       erroring_short: 此插件当前出错。
@@ -2220,7 +2220,7 @@ zh-CN:
       full: 全屏
       half_horizontal: 横向半屏
       half_vertical: 纵向半屏
-      quadrant: 四分之一
+      quadrant: 四分之一屏
     test_request:
       button: 测试请求
       missing_url: 请先添加轮询 URL。
@@ -2228,7 +2228,7 @@ zh-CN:
       sent: 已发送：
       received: 已收到：
     missing_composition:
-      message: 还没有布局组合。添加之前，此插件不会在这台设备上显示。
+      message: 此插件还没有为这台设备配置组合画面。添加后才能在这台设备上显示。
     outlook_meeting_rooms:
       prompt: 在找会议室？
       request: 申请访问
@@ -2260,14 +2260,14 @@ zh-CN:
       back: 返回您的插件
       modal_title_required: 每个配方提交前都要经过 trmy 审查
       modal_intro_required: 我们的内部审查智能体 trmy 会在 TRMNL OG 和 TRMNL X 上、横屏和竖屏下，用 trmnlp 测试跑一遍您的插件。trmy 没发现阻碍发布的问题后，您就可以提交，之后由我们支持团队的人接手。trmy 会在这里的页面上回复，并把链接发到您的邮箱，通常在一小时内。
-      gate_closed: 请先让 trmy 审查您的最新版本。trmy 没发现阻碍配方发布的问题，或者您说明了某处为什么要保持原样之后，就可以提交。
+      gate_closed: 请先让 trmy 审查您的最新版本。trmy 未发现需要先处理的问题，或您已说明为何保留原样，即可提交人工审核。
       changed_since: 这次审查之后您改过配方。提交前请再请 trmy 审查一次。
-      passed: trmy 没发现阻碍配方发布的问题，现在就可以提交。
-      held: trmy 希望您先完成上面的修改再提交。改完后再请它审查，或在下方说明某处为什么要保持原样。
+      passed: trmy 未发现需要先处理的问题，您现在可以提交人工审核。
+      held: 请按上面的建议修改后，再请 trmy 审查。您也可以在下方说明为何保留原样。
       justification_label: 为什么保持原样？
       justification_placeholder: X 上的文字故意调小了，这样一整周能放在一屏里。
       justification_submit: 保存我的理由
-      your_reason: 您的理由。现在可以提交了，我们团队审核配方时会一起看。
+      your_reason: 您的说明已保存。现在可以提交，团队审核配方时会一并查看。
       failed_too_large: 这个配方的文本超过 %{size} kB，超出 trmy 能检查的范围，所以没能审查。请精简后再请它审查，或者准备好后直接提交，我们团队会有人来看。
     data_flow:
       title: 数据流
@@ -2275,7 +2275,7 @@ zh-CN:
     ai_transform:
       no_route: 请在“账户 → AI 智能体”中添加 API 密钥，或连接一台 TRMNL 设备，才能运行此插件的提示词。
       api_key_refused: "%{provider} 拒绝了您的 API 密钥。请在“账户 → AI 智能体”中检查。"
-      out_of_credit: AI 额度已用完。充值额度之前，您的设备会一直显示提醒。
+      out_of_credit: AI 额度已用完。额度补足前，您的设备会一直显示提醒。
       empty_reply: 模型返回了空回复。此插件保留了上一张画面。
       truncated: 回复超过 %{max_tokens} 个 token，被截断了。此插件保留了上一张画面。
       front_matter_not_a_map: 提示词的 front matter 必须是选项列表，每行一个。
@@ -2286,13 +2286,13 @@ zh-CN:
       reload: 充值
     row:
       degraded: 运行异常
-      erroring: 已停止
+      erroring: 已停止刷新
       recipe_degraded: 配方运行异常
-      recipe_erroring: 配方已停止
+      recipe_erroring: 配方已停止刷新
       fork: 分支
       instance: 实例 %{id}
       read_only: 只读
-      recipe_master: 配方母版
+      recipe_master: 配方源插件
     api_endpoint_picker:
       adapted_from: 改编自
       api_page_html: API 页面 &rarr;
@@ -2417,9 +2417,9 @@ zh-CN:
       own_unchanged: 您没有改过这个文件。
       own_changed: 您也改过这个文件。采纳配方的改动会保留您的修改。
       conflict: 您和配方改了相同的行，无法合并。您可以改用配方的版本，之后可在编辑器的历史记录中撤销。
-      no_copy: 您的副本比复制时的记录还旧，所以这里显示的是您的版本与配方版本的对比。使用配方的版本会替换您的版本，之后可在编辑器的历史记录中撤销。
+      no_copy: 这份副本创建得较早，当时没有记录您复制的是哪个版本，所以这里直接对比您的副本与当前配方。使用配方的版本会覆盖您的版本，您可以在编辑器的历史记录中撤销。
       results:
-        merged: 已把配方对 %{file} 的改动合并进来。
+        merged: 已采纳配方对 %{file} 的改动。
         replaced: "%{file} 现在使用配方的版本。"
         conflict: "%{file} 的改动与您的修改冲突，未保存任何内容。"
         not_mergeable: "%{file} 只能使用配方的版本。"
@@ -2431,13 +2431,13 @@ zh-CN:
         markup_full: 全屏
         markup_half_horizontal: 横向半屏
         markup_half_vertical: 纵向半屏
-        markup_quadrant: 四分之一
+        markup_quadrant: 四分之一屏
         markup_shared: 共享标记
         transform_js: 转换脚本
         tidbyt_canvas: Tidbyt 画布
         vestaboard_canvas: Vestaboard 画布
     wall_picture:
-      share: 挂墙分享
+      share: 分享挂墙效果图
       hint: 生成一个公开页面，把这张画面放在挂在墙上的 TRMNL 里展示，想发到哪里都行。
       confirm_button: 生成公开页面
       confirm: 这会生成一个显示此画面的公开页面。任何拿到链接的人都能看到，搜索引擎也可能收录。
