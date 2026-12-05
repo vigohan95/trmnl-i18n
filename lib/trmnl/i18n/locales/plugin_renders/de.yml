@@ -453,14 +453,14 @@ de:
     asana:
       due: due %{date}
     beehiiv:
-      click_rate: Click Rate
-      clicks: Clicks
-      open: Open
-      open_rate: Open Rate
-      recipients: Recipients
-      spam_complaints: Spam Complaints
-      subject: Subject
-      unsubscribes: Unsubscribes
+      click_rate: Klickrate
+      clicks: Klicks
+      open: Öffnungen
+      open_rate: Öffnungsrate
+      recipients: Empfänger
+      spam_complaints: Spam-Beschwerden
+      subject: Betreff
+      unsubscribes: Abmeldungen
     bible_verses:
       daily_scripture: Daily Scripture
       word_of_god: Word of God
@@ -480,17 +480,17 @@ de:
     coinmarketcap:
       daily_change: Daily Change
     convertkit_analytics:
-      account_dashboard: Account dashboard
-      click_rate: Click rate
-      clicks: Clicks
-      metric: Metric
-      open_rate: Open rate
-      products_sold: Products Sold
-      recipients: Recipients
+      account_dashboard: Konto-Dashboard
+      click_rate: Klickrate
+      clicks: Klicks
+      metric: Kennzahl
+      open_rate: Öffnungsrate
+      products_sold: Verkaufte Produkte
+      recipients: Empfänger
       status: Status
-      subscribers: Subscribers
-      unsubscribes: Unsubscribes
-      value: Value
+      subscribers: Abonnenten
+      unsubscribes: Abmeldungen
+      value: Wert
     days_left_retirement:
       progress: Progress
       title: Progress To Retirement
@@ -633,15 +633,15 @@ de:
         other: "%{count}-Month Change"
       net_worth: Net Worth
     mailchimp_analytics:
-      clicks: Clicks
-      emails_sent: Emails Sent
-      growth_history: Mailchimp Growth History
+      clicks: Klicks
+      emails_sent: Gesendete E-Mails
+      growth_history: Mailchimp-Abonnentenentwicklung
       hard_bounce: Hard Bounce
-      open_rate: Open Rate
+      open_rate: Öffnungsrate
       soft_bounce: Soft Bounce
-      subscribers: Subscribers
-      unique_opens: Unique Opens
-      unsubscribers: Unsubscribers
+      subscribers: Abonnenten
+      unique_opens: Eindeutige Öffnungen
+      unsubscribers: Abgemeldete
     managed_display:
       needs_setup:
         description: Assign this device to a room in your TRMNL apps.
@@ -660,14 +660,14 @@ de:
         other: "%{comments} comments"
       volume_bet: "%{volume} bet"
     postmark_analytics:
-      bounce_rate: Bounce Rate
-      bounced: Bounced
-      clicks: Clicks
-      emails_sent: Emails Sent
-      errors: Errors
-      open_rate: Open Rate
-      spam_complaints: Spam Complaints
-      unique_opens: Unique Opens
+      bounce_rate: Bounce-Rate
+      bounced: Bounces
+      clicks: Klicks
+      emails_sent: Gesendete E-Mails
+      errors: Fehler
+      open_rate: Öffnungsrate
+      spam_complaints: Spam-Beschwerden
+      unique_opens: Eindeutige Öffnungen
     private_plugin:
       view_not_available: "%{view} view not available."
     product_hunt:
