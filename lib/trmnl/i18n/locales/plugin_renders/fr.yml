@@ -418,17 +418,17 @@ fr:
       paused_message: The %{plugin} plugin was paused after repeated render errors. Fix its settings and reset its health to resume.
       paused_title: Plugin Paused
     notion:
-      untitled: Untitled
-      database_view: Database view
-      empty_description: Check your Notion configuration and try again
-      empty_description_short: Check your Notion configuration
-      empty_description_xshort: Check config
-      empty_title: No Content Available
-      empty_title_short: No Content
-      error_title: Notion Error
-      error_title_short: Error
+      untitled: Sans titre
+      database_view: Vue de base de données
+      empty_description: Vérifiez votre configuration Notion et réessayez
+      empty_description_short: Vérifiez votre configuration Notion
+      empty_description_xshort: Vérifiez la config
+      empty_title: Aucun contenu disponible
+      empty_title_short: Aucun contenu
+      error_title: Erreur Notion
+      error_title_short: Erreur
       image: Image
-      image_placeholder: Image placeholder
+      image_placeholder: Espace réservé pour image
     rss_feed:
       no_content: No Content
       parse_error_message: 'Message: %{message}'
@@ -612,19 +612,19 @@ fr:
       rewatch: rewatch
     linkedin_page:
       metrics:
-        clicks: Clicks
-        comments: Comments
-        engagement_rate: Engagement Rate
-        followers: Followers
+        clicks: Clics
+        comments: Commentaires
+        engagement_rate: Taux d'engagement
+        followers: Abonnés
         impressions: Impressions
-        new_followers: New Followers
-        reactions: Reactions
-        shares: Shares
+        new_followers: Nouveaux abonnés
+        reactions: Réactions
+        shares: Partages
       chart_labels:
-        clicks: Clicks
-        engagement_rate: Engagement Rate
+        clicks: Clics
+        engagement_rate: Taux d'engagement
         impressions: Impressions
-        new_followers: New Followers
+        new_followers: Nouveaux abonnés
     lunch_money:
       assets: Assets
       liabilities: Liabilities
@@ -768,18 +768,18 @@ fr:
     workflowy:
       no_items: No items to display
     youtube_analytics:
-      average_view_duration: Average View Duration
-      comments: Comments
-      hours: Hours
-      likes: Likes
+      average_view_duration: Durée moyenne de visionnage
+      comments: Commentaires
+      hours: Heures
+      likes: J'aime
       minutes: Minutes
-      shares: Shares
-      subscribers_gained: Subscribers Gained
-      view_through_rate: View Through Rate
-      views: Views
-      watched: "%{unit} Watched"
-      subscribers: Subscribers
-      total_views: Total Views
+      shares: Partages
+      subscribers_gained: Abonnés gagnés
+      view_through_rate: Taux de visionnage complet
+      views: Vues
+      watched: '%{unit} de visionnage'
+      subscribers: Abonnés
+      total_views: Vues totales
     system_screens:
       byod_error:
         title: License needed
